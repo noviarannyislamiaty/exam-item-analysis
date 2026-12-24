@@ -1,0 +1,27 @@
+{
+  "n_students": 800,
+  "n_items": 30,
+  "mean_score": 15.33625,
+  "sd_score": 5.743969527904897,
+  "kr20": 0.8270787941288119,
+  "cronbach_alpha": 0.8270787941288119,
+  "sem": 2.3885605493361113,
+  "mean_p": 0.5112083333333334,
+  "mean_r_pbis": 0.33644454159945736,
+  "irt_converged": true,
+  "irt_iterations": 26,
+  "irt_loglik": -13848.19377975789,
+  "theta_peak_information": -0.09999999999999964,
+  "max_information": 6.621957198716294,
+  "n_flag_critical": 1,
+  "n_flag_revise": 1,
+  "n_flag_review": 6,
+  "n_ok": 22,
+  "miskeys": [
+    "Q12"
+  ],
+  "recovery_r_b": 0.9962635509432848,
+  "recovery_r_a": 0.9776051264413258,
+  "rmse_b": 0.15717402404127986,
+  "rmse_a": 0.1411017295872943
+}

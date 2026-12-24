@@ -1,0 +1,31 @@
+item,severity,codes,reasons,teacher_feedback
+Q12,critical,MISKEY;NEG_DISC;TOO_HARD;ALPHA_UP;IRT_LOW_A,"Possible wrong answer key: the key says B, but strong students chose A more often (70% vs 14%). Check the key before releasing scores. Negative discrimination (r = -0.16): students who did worse overall got this item right more often than strong students. Very hard: only 18.2% answered correctly. Removing this item would raise reliability from 0.827 to 0.836. IRT slope a = -0.51 is below 0.50 (flat curve).","Q12: Possible wrong answer key: the key says B, but strong students chose A more often (70% vs 14%). Check the key before releasing scores. Negative discrimination (r = -0.16): students who did worse overall got this item right more often than strong students. Very hard: only 18.2% answered correctly. Removing this item would raise reliability from 0.827 to 0.836. IRT slope a = -0.51 is below 0.50 (flat curve). Suggested next steps: (1) Verify the answer key first; if the key is wrong, rescore everyone. (2) Read the stem and options with a colleague; look for a trick or a second defensible answer. (3) Check that the topic was taught and that the stem is not misleading. (4) Consider dropping or rewriting it before the next sitting. (5) The item measures little of the shared skill; rewrite or replace."
+Q24,revise,LOW_DISC;ALPHA_UP;IRT_LOW_A,Low discrimination (r = 0.05 < 0.20): the item barely separates stronger from weaker students; wording may be ambiguous. Removing this item would raise reliability from 0.827 to 0.832. IRT slope a = 0.13 is below 0.50 (flat curve).,Q24: Low discrimination (r = 0.05 < 0.20): the item barely separates stronger from weaker students; wording may be ambiguous. Removing this item would raise reliability from 0.827 to 0.832. IRT slope a = 0.13 is below 0.50 (flat curve). Suggested next steps: (1) Tighten the wording and make sure only one option is clearly best. (2) Consider dropping or rewriting it before the next sitting. (3) The item measures little of the shared skill; rewrite or replace.
+Q06,review,NFD,Non-functioning distractor(s): C (0.4%) chosen by under 5% of students; replace with a plausible wrong answer.,Q06: Non-functioning distractor(s): C (0.4%) chosen by under 5% of students; replace with a plausible wrong answer. Suggested next steps: (1) Replace the unused option with a common student misconception.
+Q07,review,NFD,Non-functioning distractor(s): B (3.1%) chosen by under 5% of students; replace with a plausible wrong answer.,Q07: Non-functioning distractor(s): B (3.1%) chosen by under 5% of students; replace with a plausible wrong answer. Suggested next steps: (1) Replace the unused option with a common student misconception.
+Q10,review,NFD,"Non-functioning distractor(s): B (3.4%), D (4.1%) chosen by under 5% of students; replace with a plausible wrong answer.","Q10: Non-functioning distractor(s): B (3.4%), D (4.1%) chosen by under 5% of students; replace with a plausible wrong answer. Suggested next steps: (1) Replace the unused option with a common student misconception."
+Q18,review,NFD,Non-functioning distractor(s): D (0.9%) chosen by under 5% of students; replace with a plausible wrong answer.,Q18: Non-functioning distractor(s): D (0.9%) chosen by under 5% of students; replace with a plausible wrong answer. Suggested next steps: (1) Replace the unused option with a common student misconception.
+Q25,review,TOO_HARD,Very hard: only 19.9% answered correctly.,Q25: Very hard: only 19.9% answered correctly. Suggested next steps: (1) Check that the topic was taught and that the stem is not misleading.
+Q29,review,TOO_HARD,Very hard: only 19.9% answered correctly.,Q29: Very hard: only 19.9% answered correctly. Suggested next steps: (1) Check that the topic was taught and that the stem is not misleading.
+Q01,ok,,No issues found.,Q01: works as intended. No action needed.
+Q02,ok,,No issues found.,Q02: works as intended. No action needed.
+Q03,ok,,No issues found.,Q03: works as intended. No action needed.
+Q04,ok,,No issues found.,Q04: works as intended. No action needed.
+Q05,ok,,No issues found.,Q05: works as intended. No action needed.
+Q08,ok,,No issues found.,Q08: works as intended. No action needed.
+Q09,ok,,No issues found.,Q09: works as intended. No action needed.
+Q11,ok,,No issues found.,Q11: works as intended. No action needed.
+Q13,ok,,No issues found.,Q13: works as intended. No action needed.
+Q14,ok,,No issues found.,Q14: works as intended. No action needed.
+Q15,ok,,No issues found.,Q15: works as intended. No action needed.
+Q16,ok,,No issues found.,Q16: works as intended. No action needed.
+Q17,ok,,No issues found.,Q17: works as intended. No action needed.
+Q19,ok,,No issues found.,Q19: works as intended. No action needed.
+Q20,ok,,No issues found.,Q20: works as intended. No action needed.
+Q21,ok,,No issues found.,Q21: works as intended. No action needed.
+Q22,ok,,No issues found.,Q22: works as intended. No action needed.
+Q23,ok,,No issues found.,Q23: works as intended. No action needed.
+Q26,ok,,No issues found.,Q26: works as intended. No action needed.
+Q27,ok,,No issues found.,Q27: works as intended. No action needed.
+Q28,ok,,No issues found.,Q28: works as intended. No action needed.
+Q30,ok,,No issues found.,Q30: works as intended. No action needed.
